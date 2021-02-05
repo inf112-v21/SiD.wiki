@@ -1,5 +1,9 @@
 # Welcome to the SiD wiki!
 
+## Index:
+
+* [Roller og Ansvarsområder](https://github.com/inf112-v21/SiD/wiki/Roller-og-Ansvarsområder)
+
 ## Aktuelt
 
 ### Denne ukens mål (Uke 2):
