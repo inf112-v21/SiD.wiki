@@ -20,7 +20,7 @@
 ### Prosjektregler/Spilleregler:
 * Alle sjekker discordchaten min 1 gang pr. dag.
 * Skriv det du ønsker å ta opp neste møte i "notater_til_møte" i prosjektdokumenter.
-* Ikke lov å endre/refaktorere andres kode uten at de tillater det eller at gruppen har bestemt seg for å refaktorer.
+* Ikke lov å endre/refaktorere andres kode uten at de tillater det eller at gruppen har bestemt seg for å refaktorere (så du ikke ødelegger noe).
 * Lag test på det programmet skal kunne gjøre før du skriver kode for det. Beskriv oppførsel før du koder for funksjon.
 * Om du har en bekymring, eller noe du tenker vi har glemt, eller hva som helst du tenker gruppen bør reflektere over: SiD. Om du er usikker på om det er nødvendig å si tar du det heller opp enn å la det være.
 * Om du møter på et problem, spør raskt i chaten. Sleng ut en ping @everyone.
