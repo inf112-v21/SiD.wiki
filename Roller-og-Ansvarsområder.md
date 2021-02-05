@@ -16,6 +16,6 @@ _Fører det som blir tatt opp på fredags-gruppetimen, og oppdaterer til tider W
 **Prosessansvarlig:** Alle.<br/>
 _Foreløpig er alle ansvarlig for kontroll av prosessen vår._
 
-**Ansvarlig for kodekvalitet:** Alle.
+**Ansvarlig for kodekvalitet:** Alle.<br/>
 _Foreløpig er alle ansvarlig for å kontrollere at koden til prosjektet holder visse standarder – i stil, ryddighet og dokumentasjon_
 
