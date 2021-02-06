@@ -1,8 +1,12 @@
 # Welcome to the SiD wiki!
 
+***
+
 ## Index:
 
 * [Roller og Ansvarsområder](https://github.com/inf112-v21/SiD/wiki/Roller-og-Ansvarsområder)
+
+***
 
 ## Aktuelt
 
@@ -16,6 +20,8 @@
 ### Møtestruktur:
 * Tirsdag(16-18): Felles arbeids-session, mulig å ta opp utfordinger. 
 * Fredag(Gruppetime): Planlegging av sprint, Retrospektiv, Tar større valg, Kurskorrigerer og mer. 
+
+***
 
 ## Prosjektinfo
 * Vi lager et RoboRally-spill.
@@ -35,6 +41,8 @@
 * Kartdesigner: Hovedansvar: Emil.
 * Spillekspert: Andreas; Markus.
 * Kvalitetssjekker av kode: Alle.
+
+***
 
 ## Annet:
 
