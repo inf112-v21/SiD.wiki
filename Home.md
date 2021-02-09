@@ -12,6 +12,8 @@
 
 ### Denne ukens mål (Uke 2):
 * Til fredag skal vi ha gått gjennom libgdx-tutorial og tileD (helst før tirsdag).
+* Gå gjennom koden til Emil, leke med koden, forstå den.
+* På fredag går vi gjennom deloppgave 4.5.
 
 ### _TODO_ denne uken:
 * Etter TIRSDAG skal vi være ferdig med våre første spefikasjoner. De første brukerhistoriene er lagd. De første task'ene er ferdig for å begynne å implementeres. Første akseptansekritererier klare.
