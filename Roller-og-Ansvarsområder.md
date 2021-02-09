@@ -3,6 +3,10 @@
 
 ***
 
+**Spesifikasjonsmester (Ansvarlig):** Terje.<br/>
+_Terje er ansvarlig for føring og kvalitet på spesifikasjoner, brukerhistorier og akseptansekriterier, og fører dette
+mens gruppen dikterer._
+
 **Spillekspert:** Andreas, Markus.<br/>
 _Vi trenger at noen har absolutt forståelse for spillet, dets elementer, regler og oppførsel. Ved å ha noen som er "eksperter" på
 spillet vil de hjelpe gruppen med å se mulige feilimplementeringer, samt svare på aktuelle spørsmål._
