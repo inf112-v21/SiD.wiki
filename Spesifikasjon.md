@@ -5,19 +5,19 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 
 
 * Brukerhistorier
-@ Akseptansekriterier
+* @ Akseptansekriterier
 
 ### 1. Vise et spillebrett 
 * Som en spiller ønsker jeg å se spillebrettet for å orientere meg.
-@ Når programmer starter vises et vindu med grafikk til spillebrettet.
+* @ Når programmer starter vises et vindu med grafikk til spillebrettet.
 
 ### 2. Vise brikke på spillebrett 
 * Som en spiller ønsker jeg å se egen unik spiller-brikke på brettet for å vite hvor jeg er på spillebrettet.
-@ Alle skal kunne se brikken til spilleren på spillebrettet.
+* @ Alle skal kunne se brikken til spilleren på spillebrettet.
 
 ### 3. Flytte brikke (vha taster e.l. for testing)
 * Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.
-@ Når en piltast trykkes beveges spillebrikken i en retning
+* @ Når en piltast trykkes beveges spillebrikken i en retning
 @ Hvis spilleren trykker høyre, vil robotens x-verdi øke med 1
 @ Hvis spilleren trykker venstre, vil robotens x-verdi synke med 1
 @ Hvis spilleren trykker opp, vil robotens y-verdi øke med 1
@@ -45,13 +45,16 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Spillet har en kortstokk representert av en shufflet stack
 @ Bruke Pop() for å tømme kortstokken mens man deler ut.
 
-8. Velge 5 kort 
+### 8. Velge 5 kort 
 * Som et spill vil jeg ikke at spillerne skal ha mer enn 5 kort slik at en spiller ikke kan ha alle kortene samtidig.
-@ Spillerne kan ikke holde mer enn 5 kort fra kortstokken representert av en ArrayList
+* @ Spillerne kan ikke holde mer enn 5 kort fra kortstokken representert av en ArrayList
 
-9. Bevege robot ut fra valgte kort
+### 9. Bevege robot ut fra valgte kort
 * Som en spiller ønsker jeg å gi instrukser til roboten med kortene mine, for at den skal bevege seg.
 @ Roboten flyttes etter kortets instrukser
+
+### 10. Rotere brikken
+
 
 
 https://design.entur.org/kom-i-gang/for-designere/brukerhistorier
