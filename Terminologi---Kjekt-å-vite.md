@@ -13,4 +13,4 @@ private / public eksempel fra roborally ... to be continued
 Program/motoren-> I et skall\
 Spill -> Startes fra programmet\
 Brett -> opprettes/velges av Spill\
-Spiller -> Styrer robot\
+Spiller -> Styrer robot
