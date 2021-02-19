@@ -30,13 +30,13 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 
 ### 5. Robot vinner ved å besøke flagg 
 * Som robot vil jeg vinne ved å besøke alle flaggene i riktig rekkefølge for at spillet skal ha et mål.
-* Som robot ønsker jeg å ha en oversikt over hvilke flagg jeg har besøkt i riktig rekkefølge for å kunne vinne.
-@ Gitt at en robot har passert flaggene i riktig rekkefølge (n … n-1) skal roboten vinne når den når flagg n
+* Som robot ønsker jeg å ha en oversikt over hvilke flagg jeg har besøkt i riktig rekkefølge for å kunne vinne.\
+@ Gitt at en robot har passert flaggene i riktig rekkefølge (n … n-1) skal roboten vinne når den når flagg n\
 @ Roboten har en liste over flagg den har besøkt i riktig rekkefølge
 
 ### 6. Spille fra flere maskiner (vise brikker for alle spillere, flytte brikker for alle spillere) 
-* Som spillere ønsker vi å kunne spille flere samtidig, for å kunne spille mot hverandre.
-@ Flere spillere ser samme brett på hver sin maskin
+* Som spillere ønsker vi å kunne spille flere samtidig, for å kunne spille mot hverandre.\
+@ Flere spillere ser samme brett på hver sin maskin\
 @ Trekkene til enhver spiller vises på alle maskinene
 
 ### 7. Dele ut kort 
