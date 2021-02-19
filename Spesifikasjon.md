@@ -5,15 +5,15 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 
 
 * Brukerhistorier
-* @ Akseptansekriterier
+@ Akseptansekriterier
 
 ### 1. Vise et spillebrett 
 * Som en spiller ønsker jeg å se spillebrettet for å orientere meg.
-* @ Når programmer starter vises et vindu med grafikk til spillebrettet.
+@ Når programmer starter vises et vindu med grafikk til spillebrettet.
 
 ### 2. Vise brikke på spillebrett 
 * Som en spiller ønsker jeg å se egen unik spiller-brikke på brettet for å vite hvor jeg er på spillebrettet.
-* @ Alle skal kunne se brikken til spilleren på spillebrettet.
+@ Alle skal kunne se brikken til spilleren på spillebrettet.
 
 ### 3. Flytte brikke (vha taster e.l. for testing)
 * Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.
@@ -24,7 +24,7 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Hvis spilleren trykker ned, vil robotens y-verdi synke med 1
 
 ### 4. Robot besøker flagg 
-* Som robot vil jeg besøke flagg for å få poeng.
+* Som robot vil jeg besøke flagg for å få poeng.\
 @ Gitt at en robot passere et flaggs koordinater, skal roboten kåres som vinner.
 @ Fremtidig kriterie: Gitt at robot lever og passerer et flagg(i riktig rekkefølge), skal en flagg-counter økes. (skal robot eller spill holde styr på counter?)
 
@@ -41,7 +41,7 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 
 ### 7. Dele ut kort 
 * Som et spill vil jeg at spillerne skal få utdelt tilfeldige kort for å bevege robotene sine.
-* Som et spill vil jeg at kortstokken tømmes etter hvert som spillerne får kort for at spillerne ikke får alle de samme kortene
+* Som et spill vil jeg at kortstokken tømmes etter hvert som spillerne får kort for at spillerne ikke får alle de samme kortene\
 @ Spillet har en kortstokk representert av en shufflet stack
 @ Bruke Pop() for å tømme kortstokken mens man deler ut.
 
