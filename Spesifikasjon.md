@@ -16,8 +16,8 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Alle skal kunne se brikken til spilleren på spillebrettet.
 
 ### 3. Flytte brikke (vha taster e.l. for testing)
-* Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.
-* @ Når en piltast trykkes beveges spillebrikken i en retning
+* Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.\
+@ Når en piltast trykkes beveges spillebrikken i en retning
 @ Hvis spilleren trykker høyre, vil robotens x-verdi øke med 1
 @ Hvis spilleren trykker venstre, vil robotens x-verdi synke med 1
 @ Hvis spilleren trykker opp, vil robotens y-verdi øke med 1
