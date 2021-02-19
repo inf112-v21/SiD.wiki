@@ -46,11 +46,11 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Bruke Pop() for å tømme kortstokken mens man deler ut.
 
 ### 8. Velge 5 kort 
-* Som et spill vil jeg ikke at spillerne skal ha mer enn 5 kort slik at en spiller ikke kan ha alle kortene samtidig.
-* @ Spillerne kan ikke holde mer enn 5 kort fra kortstokken representert av en ArrayList
+* Som et spill vil jeg ikke at spillerne skal ha mer enn 5 kort slik at en spiller ikke kan ha alle kortene samtidig.\
+@ Spillerne kan ikke holde mer enn 5 kort fra kortstokken representert av en ArrayList
 
 ### 9. Bevege robot ut fra valgte kort
-* Som en spiller ønsker jeg å gi instrukser til roboten med kortene mine, for at den skal bevege seg.
+* Som en spiller ønsker jeg å gi instrukser til roboten med kortene mine, for at den skal bevege seg.\
 @ Roboten flyttes etter kortets instrukser
 
 ### 10. Rotere brikken
