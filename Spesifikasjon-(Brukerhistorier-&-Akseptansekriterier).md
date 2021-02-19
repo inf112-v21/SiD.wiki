@@ -8,11 +8,11 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Akseptansekriterier
 
 ### 1. Vise et spillebrett 
-* Som en spiller ønsker jeg å se spillebrettet for å orientere meg.
+* Som en spiller ønsker jeg å se spillebrettet for å orientere meg.\
 @ Når programmer starter vises et vindu med grafikk til spillebrettet.
 
 ### 2. Vise brikke på spillebrett 
-* Som en spiller ønsker jeg å se egen unik spiller-brikke på brettet for å vite hvor jeg er på spillebrettet.
+* Som en spiller ønsker jeg å se egen unik spiller-brikke på brettet for å vite hvor jeg er på spillebrettet.\
 @ Alle skal kunne se brikken til spilleren på spillebrettet.
 
 ### 3. Flytte brikke (vha taster e.l. for testing)
