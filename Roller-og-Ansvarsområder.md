@@ -14,7 +14,7 @@ spillet vil de hjelpe gruppen med å se mulige feilimplementeringer, samt svare 
 **Kartdesign:** Emil har hovedansvaret, men resten av gruppa er også ment å ha innsikt i dette.<br/>
 _Den ansvarlige for kartdesign har det største ansvaret for å forstå kart-verktøyet, og for å produsere kartelementer og kart._
 
-**Møtereferat:** Daniel.<br/>
+**Møtereferat:** Alle. Det går på rundgang.<br/>
 _Fører det som blir tatt opp på fredags-gruppetimen, og oppdaterer til tider Wiki og Issues_
 
 **Prosessansvarlig:** Alle.<br/>
