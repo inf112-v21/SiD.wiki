@@ -9,7 +9,7 @@ Direction: kompassretning
 Robot = Brikke\
 Robot =/= Player!
 
-"linje 88 for hitler"\
+"linje 88 for hitler"
 * 88 is a white supremacist numerical code for "Heil Hitler.
 
 The single-responsibility principle (SRP) states that every class in a computer program should have responsibility over a single part of that program's functionality, which it should encapsulate.
