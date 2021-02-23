@@ -17,7 +17,7 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 
 ### 3. Flytte brikke (vha taster e.l. for testing)
 * Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.\
-@ Når en piltast trykkes beveges spillebrikken i en retning
+@ Når en piltast trykkes beveges spillebrikken i en retning\
 @ Hvis spilleren trykker høyre, vil robotens x-verdi øke med 1
 @ Hvis spilleren trykker venstre, vil robotens x-verdi synke med 1
 @ Hvis spilleren trykker opp, vil robotens y-verdi øke med 1
@@ -54,14 +54,16 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Roboten flyttes etter kortets instrukser
 
 
-* Som utvikler ønsker jeg et kommando-linje-verktøy som kan navigere ulike menyer for å sette opp og starte spill, for å ha mulighet til å organisere og starte spill.
-@ Har et kommandolinjeverktøyet som kan velge kart, legge til spillere og eksterne (online) spillere, og 	starte spill.
+### Kommandolinje
+* Som utvikler ønsker jeg et kommando-linje-verktøy som kan navigere ulike menyer for å sette opp og starte spill, for å ha mulighet til å organisere og starte spill.\
+@ Har et kommandolinjeverktøyet som kan velge kart, legge til spillere og eksterne (online) spillere, og starte spill.
 
-	- Som utvikler ønsker jeg en kommandolinjefunksjonalitet som gjør at jeg kan spille roborally (få kort, 	velge kort osv.) frem til en bedre GUI er på plass.
-	@ Mens GUI viser brett kan man i kommandolinje kjøre runder, få kort, velge kort og kjøre sekvens, og 	se det skje i GUI.
 
-- Som utvikler ønsker jeg en mulighet til å kjøre programmet i testmodus (“test” som parameter i main 	feks) der jeg kan hoppe rett inn i spill, for at jeg ikke skal trenge å gå gjennom menyer hver gang jeg kjører spillet.
-@ Ved å gi “test” som parameter i java Main “test” starter programmet en gui med demobrett med en 	gang.
+* Som utvikler ønsker jeg en kommandolinjefunksjonalitet som gjør at jeg kan spille roborally (få kort, velge kort osv.) frem til en bedre GUI er på plass.\
+@ Mens GUI viser brett kan man i kommandolinje kjøre runder, få kort, velge kort og kjøre sekvens, og 	se det skje i GUI.
+
+* Som utvikler ønsker jeg en mulighet til å kjøre programmet i testmodus (“test” som parameter i main feks) der jeg kan hoppe rett inn i spill, for at jeg ikke skal trenge å gå gjennom menyer hver gang jeg kjører spillet.\
+@ Ved å gi “test” som parameter i java Main “test” starter programmet en gui med demobrett med en gang.\
 @ I demoen kan brikker styres ved piltaster.
 
 
