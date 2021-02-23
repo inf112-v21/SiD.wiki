@@ -54,24 +54,24 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 @ Roboten flyttes etter kortets instrukser
 
 
-### Kommandolinje
+### 10. Kommandolinje verktøy
 * Som utvikler ønsker jeg et kommando-linje-verktøy som kan navigere ulike menyer for å sette opp og starte spill, for å ha mulighet til å organisere og starte spill.\
 @ Har et kommandolinjeverktøyet som kan velge kart, legge til spillere og eksterne (online) spillere, og starte spill.
 
 
+### 11. Kommandolinje funksjonalitet
 * Som utvikler ønsker jeg en kommandolinjefunksjonalitet som gjør at jeg kan spille roborally (få kort, velge kort osv.) frem til en bedre GUI er på plass.\
 @ Mens GUI viser brett kan man i kommandolinje kjøre runder, få kort, velge kort og kjøre sekvens, og 	se det skje i GUI.
 
+### 12. Kjøre program i et testmodus
 * Som utvikler ønsker jeg en mulighet til å kjøre programmet i testmodus (“test” som parameter i main feks) der jeg kan hoppe rett inn i spill, for at jeg ikke skal trenge å gå gjennom menyer hver gang jeg kjører spillet.\
 @ Ved å gi “test” som parameter i java Main “test” starter programmet en gui med demobrett med en gang.\
 @ I demoen kan brikker styres ved piltaster.
 
 
-
-
-
-
-### 10. Rotere brikken
+### 12.1 Rotere brikken (testmodus-extension)
+* Som spiller vil jeg skifte orientation til roboten min ved hjelp av en knapp.\
+@ Når jeg trykker på knappen vil robotens retningvariabel og sprite bli oppdatert med ny retning.
 
 
 
