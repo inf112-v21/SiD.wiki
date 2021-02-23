@@ -4,8 +4,8 @@ Spesifikasjonen forteller oss om funksjonalitet spillet skal ha, og gir oss ogs�
 hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre i griddet)
 
 
-* Brukerhistorier
-@ Akseptansekriterier
+* Brukerhistorier\
+@ Akseptansekriterier - Skrives som å beskrive en test
 
 ### 1. Vise et spillebrett 
 * Som en spiller ønsker jeg å se spillebrettet for å orientere meg.\
