@@ -1,4 +1,4 @@
-# Spesifikasjonr
+# Spesifikasjoner
 
 Spesifikasjonen forteller oss om funksjonalitet spillet skal ha, og gir oss også informasjon om sentrale designvalg for eksempel 
 hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre i griddet)
