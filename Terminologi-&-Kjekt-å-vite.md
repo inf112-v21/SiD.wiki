@@ -3,7 +3,7 @@ Terminologi (Skriv en kommentar hvis noe er feil/ikke gir mening, eller bare uen
 
 Struktur - Hva i huleste er det? -Terje
 
-Orientation: Retning/Direction som objektet vender mot.
+Orientation: Retning/Direction som objektet vender mot.\
 Direction: kompassretning
 
 Robot = Brikke\
