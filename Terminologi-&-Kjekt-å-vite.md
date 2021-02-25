@@ -19,6 +19,8 @@ Arv (Rett meg hvis noe er feil!)\
 I vårt prosjekt arver Flag, Robot (Subclasses) enkelte egenskaper fra GridObject (Superclass)\
 Hver subclass har samme implementasjon av metoder som superclass, (men har ikke nødvendigvis samme feltvariabler(?))
 
+Abstraksjon eksempel
+
 private / public eksempel fra roborally ... to be continued (carddeal
 
 ### Oversikt over programmet
