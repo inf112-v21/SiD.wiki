@@ -3,15 +3,16 @@
 Spesifikasjonen forteller oss om funksjonalitet spillet skal ha, og gir oss også informasjon om sentrale designvalg for eksempel 
 hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre i griddet)
 
+Struktur:\
+Funksjon\
 Arbeidsoppgaver\
-Deloppgaver\
 
-* Brukerhistorier\
+* Brukerhistorier
 @ Akseptansekriterier - Skrives som å beskrive en test
 
 For å kunne utføre funksjonene under er det gitt at spillet må kunne kjøre.
 
-### 1. Vise et spillebrett \
+### 1. Vise et spillebrett
 For å vise spillbrettet må man først starte et spill fra menyen.
 
 * Som en spiller ønsker jeg å se spillebrettet for å orientere meg.\
@@ -34,11 +35,16 @@ For å flytte en brikke må man først starte et spill i menyen. Man må så try
 @ Hvis spilleren trykker ned, vil robotens y-verdi synke med 1
 
 ### 4. Robot besøker flagg 
+Nå: Man må først være i et spill hvor roboten har tilgang til flagg. Brukeren må bevege seg til et flagg.
+Mål: Når en robot landet på et flagg
+
 * Som robot vil jeg besøke flagg for å få poeng.\
 @ Gitt at en robot passere et flaggs koordinater, skal roboten kåres som vinner.
 @ Fremtidig kriterie: Gitt at robot lever og passerer et flagg(i riktig rekkefølge), skal en flagg-counter økes. (skal robot eller spill holde styr på counter?)
 
-### 5. Robot vinner ved å besøke flagg 
+### 5. Robot vinner ved å besøke flagg
+Når en robot plukker opp det
+
 * Som robot vil jeg vinne ved å besøke alle flaggene i riktig rekkefølge for at spillet skal ha et mål.
 * Som robot ønsker jeg å ha en oversikt over hvilke flagg jeg har besøkt i riktig rekkefølge for å kunne vinne.\
 @ Gitt at en robot har passert flaggene i riktig rekkefølge (n … n-1) skal roboten vinne når den når flagg n\
