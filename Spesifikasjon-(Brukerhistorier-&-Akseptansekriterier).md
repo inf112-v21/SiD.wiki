@@ -10,22 +10,22 @@ Arbeidsoppgaver
 * Brukerhistorier\
 @ Akseptansekriterier - Skrives som å beskrive en test
 
-For å kunne utføre funksjonene under er det gitt at spillet må kunne kjøre.
+For å kunne utføre alle funksjonene under er det gitt at programmet må kunne kjøre.
 
 ### 1. Vise et spillebrett
-For å vise spillbrettet må man først starte et spill fra menyen.
+For å vise spillbrettet må man først starte et spill fra menyen ved å trykke på 1, 1.
 
 * Som en spiller ønsker jeg å se spillebrettet for å orientere meg.\
 @ Når programmer starter vises et vindu med grafikk til spillebrettet.
 
 ### 2. Vise brikke på spillebrett \
-For å vise en brikke må man først starte spill med minst 1 spiller fra menyen.
+For å vise en brikke må man først starte et spill fra menyen ved å trykke på 1,1.
 
 * Som en spiller ønsker jeg å se egen unik spiller-brikke på brettet for å vite hvor jeg er på spillebrettet.\
 @ Alle skal kunne se brikken til spilleren på spillebrettet.
 
 ### 3. Flytte brikke (vha taster e.l. for testing)\
-For å flytte en brikke må man først starte et spill i menyen. Man må så trykke på en en piltast.
+For å flytte en brikke må man først starte et spill i menyen ved å trykke på 1,1. Man må så trykke på en en piltast.
 
 * Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.\
 @ Når en piltast trykkes beveges spillebrikken i en retning\
@@ -35,8 +35,7 @@ For å flytte en brikke må man først starte et spill i menyen. Man må så try
 @ Hvis spilleren trykker ned, vil robotens y-verdi synke med 1
 
 ### 4. Robot besøker flagg 
-Nå: Man må først være i et spill hvor roboten har tilgang til flagg. Brukeren må bevege seg til et flagg.
-Mål: Når en robot landet på et flagg
+Man må først starte et spill fra menyen. Robot kan så bevege seg ved hjelp av piltastene frem til flagget.
 
 * Som robot vil jeg besøke flagg for å få poeng.\
 @ Gitt at en robot passere et flaggs koordinater, skal roboten kåres som vinner.
