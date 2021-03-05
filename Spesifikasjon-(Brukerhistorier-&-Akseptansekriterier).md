@@ -13,7 +13,7 @@ Arbeidsoppgaver
 For å kunne utføre alle funksjonene under er det gitt at programmet må kunne kjøre.
 
 ### 1. Vise et spillebrett
-For å vise spillbrettet må man først starte et spill fra menyen ved å trykke på 1, 1.
+For å vise spillbrettet må man først starte et spill fra menyen ved å trykke på 1,1.
 
 * Som en spiller ønsker jeg å se spillebrettet for å orientere meg.\
 @ Når programmer starter vises et vindu med grafikk til spillebrettet.
