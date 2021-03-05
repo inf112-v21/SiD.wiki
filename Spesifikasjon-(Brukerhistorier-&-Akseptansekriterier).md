@@ -25,7 +25,7 @@ For å vise en brikke må man først starte et spill fra menyen ved å trykke p�
 @ Alle skal kunne se brikken til spilleren på spillebrettet.
 
 ### 3. Flytte brikke (vha taster e.l. for testing)
-For å flytte en brikke må man først starte et spill i menyen ved å trykke på 1,1. Man må så trykke på en en piltast.
+Man må så trykke på en en piltast for å bevege seg.
 
 * Som en utvikler ønsker jeg å kunne bevege spillebrikken i spillet med piltaster for å teste brett funksjoner lettere.\
 @ Når en piltast trykkes beveges spillebrikken i en retning\
@@ -50,7 +50,7 @@ Etter at man starter et spill og beveger seg med piltastene til flagget, vil man
 @ Roboten har en liste over flagg den har besøkt i riktig rekkefølge
 
 ### 6. Spille fra flere maskiner (vise brikker for alle spillere, flytte brikker for alle spillere)
-Ikke ferdig: Velge multiplayer i menyen.
+Serveren må sende over kartet til klienten(e), sånn at de har samme kart. Klienten må sende kort-valgene sine sånn at server-kartet oppdateres.
 
 * Som spillere ønsker vi å kunne spille flere samtidig, for å kunne spille mot hverandre.\
 @ Flere spillere ser samme brett på hver sin maskin\
@@ -75,7 +75,6 @@ For å kunne bevege en robot må man først kunne velge kort. Kortene må ha til
 
 * Som en spiller ønsker jeg å gi instrukser til roboten med kortene mine, for at den skal bevege seg.\
 @ Roboten flyttes etter kortets instrukser
-
 
 ### 10. Kommandolinje verktøy
 Kommandlinjen vil ta imot input når programmet starter. Brukeren kan følge instruks på skjermen for å bytte settings.
