@@ -5,9 +5,9 @@ hvordan vi regner ut posisjon (om 0,0 er oppe til venstre eller nede til venstre
 
 Struktur:\
 Funksjon\
-Arbeidsoppgaver
+Arbeidsoppgaver: Kort beskrivelse
 
-* Brukerhistorier\
+* Brukerhistorier - Skrives som en eksempelperson vil utføre et lite mål i spillet\
 @ Akseptansekriterier - Skrives som å beskrive en test
 
 For å kunne utføre alle funksjonene under er det gitt at programmet må kunne kjøre.
