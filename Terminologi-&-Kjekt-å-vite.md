@@ -9,8 +9,7 @@ Direction: kompassretning
 Robot = Brikke\
 Robot =/= Player!
 
-"linje 88 for hitler"
-* 88 is a white supremacist numerical code for "Heil Hitler.
+linje 88 - never forget
 
 TwoPtwoF = 2player2flag.tmx
 
