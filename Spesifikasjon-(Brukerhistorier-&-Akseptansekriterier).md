@@ -129,9 +129,10 @@ Spilleren vil kunne se en liste av utdelte kort, og få mulighet til å velge ve
 
 ### GUI til meny
 * Som spiller vil jeg kunne se et grafisk brukergrensesnitt, der jeg kan navigere ved hjelp av piltaster eller peker som gjør opplevelsen mer brukervennlig. 
-@ Man skal få en slags feedback når man svever over noe eller flytter seg til en ny boks ved hjelp av piltaster.
 
-Gitt at man velger på en av knappene, skal input bli registrert og du skal få tydlig feedback på knappen funger.
+Beskrivelse: Man skal få en slags feedback når man svever over noe eller flytter seg til en ny boks ved hjelp av piltaster.
+
+@ Gitt at man velger på en av knappene, skal input bli registrert og du skal få tydlig feedback på knappen funger.
 
 
 https://design.entur.org/kom-i-gang/for-designere/brukerhistorier
