@@ -13,6 +13,8 @@ linje 88 - never forget
 
 TwoPtwoF = 2player2flag.tmx
 
+Arbeidsoppgavene skal være en punktliste med oppgaver som trengs for å oppfylle akseptansekriteriene.
+
 The single-responsibility principle (SRP) states that every class in a computer program should have responsibility over a single part of that program's functionality, which it should encapsulate.
 
 ### Repetisjon
