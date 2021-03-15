@@ -81,7 +81,7 @@ For å kunne dele ut kort må spillet først ha en kortstokk og minst en spiller
 ***
 
 ### 8. Velge 5 kort.
-For å kunne velge kort må man først få utdelt kort. Man må ha en måte gi inputs til å velge riktige kort, og helst (men ikke nødvendigvis) kunne se hvilke kort man velger.
+For å kunne velge kort må man først få utdelt kort. Man må ha en måte å se kortene på, og gi inputs til å velge riktige kort. GameScreen (ingame interface) må fungere først.
 
 * Som et spill vil jeg ikke at spillerne skal ha mer enn 5 kort slik at en spiller ikke kan ha alle kortene samtidig.
 @ Spillerne kan ikke holde mer enn 5 kort fra kortstokken representert av en ArrayList
@@ -124,6 +124,7 @@ Spilleren vil kunne se en liste av utdelte kort, og få mulighet til å velge ve
 
 * Som spiller vil jeg skifte orientation til roboten min ved hjelp av en knapp.
 @ Når jeg trykker på knappen vil robotens retningvariabel og sprite bli oppdatert med ny retning.
+Arbeidsoppgaver: Koble robotens retning til en fuksjon som også roterer sprite. Eller lage nye sprites for hver retning.
 
 ***
 
@@ -133,6 +134,18 @@ Spilleren vil kunne se en liste av utdelte kort, og få mulighet til å velge ve
 Beskrivelse: Man skal få en slags feedback når man svever over noe eller flytter seg til en ny boks ved hjelp av piltaster.
 
 @ Gitt at man velger på en av knappene, skal input bli registrert og du skal få tydlig feedback på knappen funger.
+
+***
+
+### GUI til game
+* Som spiller vil jeg kunne se kortene jeg har blitt tildelt og bruke peker til å velge
+@ Gitt at jeg velger første kort, vil det bli satt inn på plass nr 1 i den eksekverbare køen. Gitt at jeg trykker på et kort jeg har i køen, vil det gå tilbake til velgbare kort.
+
+Arbeidsoppgaver: Må ha en sidemeny ved siden av spillet mens det kjører, som kan ta inputs. Sidemenyen må få informasjon fra dealer. Kortene må være velgbare.
+
+***
+
+###
 
 
 https://design.entur.org/kom-i-gang/for-designere/brukerhistorier
